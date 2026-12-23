@@ -1,0 +1,15 @@
+include = ["desktop-minimal.toml"]
+
+[general]
+filesystem_size = 512
+
+[packages]
+file = {}
+
+[[files]]
+path = "/etc/os-release"
+data = """
+NAME="AStatsOS"
+PRETTY_NAME="AStatsOS"
+ID=astatsos
+"""
